@@ -1,0 +1,27 @@
+{
+  "id": "tester",
+  "name": "Tester",
+  "summary": "To write and run the tests that show an item done",
+  "version": 1,
+  "consumers": [
+    "worker"
+  ],
+  "knowledge": [],
+  "takes": [],
+  "kinds": [],
+  "grants": [],
+  "crew": {
+    "tier": "member",
+    "card": "tester",
+    "writes": true,
+    "stages": [
+      "test"
+    ],
+    "when": "to write and run the tests that show an item done",
+    "claims": [
+      "**/*.test.*",
+      "**/tests/**",
+      "**/__tests__/**"
+    ]
+  }
+}

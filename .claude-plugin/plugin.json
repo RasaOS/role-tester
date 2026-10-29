@@ -1,0 +1,5 @@
+{
+  "name": "rasa-role-tester",
+  "version": "0.1.0",
+  "description": "The Tester role (`tester`) as a RasaOS role module. To write and run the tests that show an item done"
+}
